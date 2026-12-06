@@ -1,5 +1,5 @@
 /* GROUP OAT BSIT 1.10
-* Group Members : Louis Zam Makinano, Jhulia Prigo, Lance Roiven Eboña,
+Group Members : Louis Zam Makinano, Jhulia Prigo, Lance Roiven Eboña,
                  Janscille Maunes, Jaizell Carl Trinidad*/
 
 #include <stdio.h>
